@@ -1,0 +1,14 @@
+{
+	"id": "hkt",
+	"name": "Var's Hollow Knight Tarots",
+	"display_name": "Var's Hollow Knight Tarots",
+	"author": [ "Blueberry" ],
+	"description": "Replaces tarots with Hollow Knight art by [instagram] @var__art",
+	"prefix": "hkt",
+	"main_file": "mod.lua",
+	"priority": 0,
+	"badge_colour": "FFFFFF",
+	"badge_text_colour": "000000",
+	"version": "1.0.0",
+	"dependencies": []
+}
